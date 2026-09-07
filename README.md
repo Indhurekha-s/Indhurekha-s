@@ -1,5 +1,5 @@
 ## Hi I'm Indhurekha S
-🎓 Second-year college student  
+🎓 Third-year college student  
 🤖 Machine Learning enthusiast  
 💻 I work on ML algorithm-based projects  
 🌱 Currently improving my skills in ML, Python, and problem solving  
